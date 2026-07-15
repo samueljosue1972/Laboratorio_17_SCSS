@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratorio 17 - Materialize</title>
+
+  <!-- Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- Materialize CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+  <!-- Personalización propia -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <nav class="red darken-2">
+    <div class="nav-wrapper container">
+      <a href="#" class="brand-logo">UTP Materialize Lab</a>
+      <a href="#" data-target="menu-mobile" class="sidenav-trigger">
+        <i class="material-icons">menu</i>
+      </a>
+      <ul class="right hide-on-med-and-down">
+        <li><a href="#componentes">Componentes</a></li>
+        <li><a href="#aplicaciones">Aplicaciones</a></li>
+        <li><a href="#formulario">Formulario</a></li>
+        <li><a href="#comparacion">Comparación</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- MENÚ LATERAL -->
+  <ul class="sidenav" id="menu-mobile">
+    <li><a href="#componentes">Componentes</a></li>
+    <li><a href="#aplicaciones">Aplicaciones</a></li>
+    <li><a href="#formulario">Formulario</a></li>
+    <li><a href="#comparacion">Comparación</a></li>
+  </ul>
+
+  <main>
+    <!-- SECCIÓN HERO -->
+    <section class="container section">
+      <div class="row">
+        <div class="col s12 m6 l6">
+          <div class="card z-depth-0" style="min-height: 400px;">
+            <div class="card-content">
+              <span class="new badge red" data-badge-caption="Semana 17"></span>
+              <h1 class="header">Materialize para interfaces web responsivas</h1>
+              <p class="flow-text grey-text text-darken-2">
+                Construye una landing page usando grilla, componentes, formularios, iconos y personalización controlada.
+              </p>
+            </div>
+            <div class="card-action" style="display: flex; gap: 15px; flex-wrap: wrap;">
+              <a href="#componentes" class="btn-large red darken-2 waves-effect waves-light" style="flex: 1; min-width: 200px; text-align: center;">Explorar componentes</a>
+              <a href="#comparacion" class="btn-large grey lighten-2 red-text text-darken-2 waves-effect" style="flex: 1; min-width: 200px; text-align: center;">Ver comparación</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col s12 m6 l6" style="display: flex; align-items: center;">
+          <article class="card hoverable z-depth-2" style="width: 100%; min-height: 400px; margin-top: 100px;">
+            <div class="card-content center-align">
+              <span class="card-title" style="font-size: 2.5rem; font-weight: 800; line-height: 1.1;">¿Qué es Materialize?</span>
+              <p class="flow-text grey-text text-darken-1" style="font-size: 1.4rem; margin-top: 20px; line-height: 1.4;">
+                Es un framework CSS basado en Material Design que facilita la creación de interfaces responsivas y visualmente consistentes.
+              </p>
+              <p class="flow-text grey-text text-darken-1" style="font-size: 1.4rem; margin-top: 10px; line-height: 1.5;">
+                Ofrece un sistema de grilla flexible, componentes preconstruidos y utilidades de diseño que aceleran el desarrollo web sin sacrificar la calidad visual.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: TARJETAS DE COMPONENTES -->
+    <section id="componentes" class="container section">
+      <div class="center-align" style="margin-bottom: 30px;">
+        <h2 class="header">Características Principales</h2>
+        <p class="grey-text text-darken-2">Lo que hace a Materialize una excelente elección.</p>
+      </div>
+      <div class="row">
+        <div class="col s12 m6 l4">
+          <article class="card hoverable">
+            <div class="card-content">
+              <span class="card-title red-text text-darken-2">Diseño responsivo</span>
+              <p>Organiza columnas que se adaptan automáticamente según el tamaño de la pantalla del dispositivo.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col s12 m6 l4">
+          <article class="card hoverable">
+            <div class="card-content">
+              <span class="card-title red-text text-darken-2">Componentes</span>
+              <p>Usa tarjetas, botones, navegación, formularios y colecciones listos para implementar.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col s12 m6 l4">
+          <article class="card hoverable">
+            <div class="card-content">
+              <span class="card-title red-text text-darken-2">Utilidades visuales</span>
+              <p>Aplica colores, alineación, sombras, efectos de ondas y espaciado de forma sencilla.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: USOS Y APLICACIONES -->
+    <section id="aplicaciones" class="container section">
+      <div class="center-align" style="margin-bottom: 30px;">
+        <h2 class="header">Usos y aplicaciones de Materialize</h2>
+        <p class="grey-text text-darken-2">Selecciona el caso relacionado con el proyecto del equipo.</p>
+      </div>
+      <div class="row">
+        <div class="col s12 m6 l3">
+          <article class="card hoverable">
+            <div class="card-content center-align">
+              <i class="material-icons red-text text-darken-2 large">web</i>
+              <span class="card-title">Landing page</span>
+              <p>Promoción de servicios o productos con alto impacto visual.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col s12 m6 l3">
+          <article class="card hoverable">
+            <div class="card-content center-align">
+              <i class="material-icons red-text text-darken-2 large">dashboard</i>
+              <span class="card-title">Panel admin</span>
+              <p>Organización de métricas, tablas y módulos de gestión.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col s12 m6 l3">
+          <article class="card hoverable">
+            <div class="card-content center-align">
+              <i class="material-icons red-text text-darken-2 large">description</i>
+              <span class="card-title">Formulario web</span>
+              <p>Captura de datos, registros y formularios de contacto.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col s12 m6 l3">
+          <article class="card hoverable">
+            <div class="card-content center-align">
+              <i class="material-icons red-text text-darken-2 large">flash_on</i>
+              <span class="card-title">Prototipo rápido</span>
+              <p>Desarrollo ágil de interfaces para validar ideas rápidamente.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: FORMULARIO DE CONTACTO -->
+    <section id="formulario" class="container section">
+      <div class="center-align" style="margin-bottom: 30px;">
+        <h2 class="header">Contáctanos</h2>
+        <p class="grey-text text-darken-2">Déjanos tu mensaje y te responderemos pronto.</p>
+      </div>
+      <div class="row">
+        <div class="col s12 l8 offset-l2">
+          <div class="card hoverable">
+            <div class="card-content">
+              <form>
+                <div class="input-field">
+                  <i class="material-icons prefix red-text text-darken-2">person</i>
+                  <input id="nombre" type="text" class="validate">
+                  <label for="nombre">Nombre completo</label>
+                </div>
+                <div class="input-field">
+                  <i class="material-icons prefix red-text text-darken-2">email</i>
+                  <input id="correo" type="email" class="validate">
+                  <label for="correo">Correo electrónico</label>
+                </div>
+                <div class="input-field">
+                  <i class="material-icons prefix red-text text-darken-2">message</i>
+                  <textarea id="mensaje" class="materialize-textarea"></textarea>
+                  <label for="mensaje">Escribe tu mensaje aquí</label>
+                </div>
+                <div class="center-align" style="margin-top: 20px;">
+                  <button class="btn red darken-2 waves-effect waves-light" type="submit">
+                    Enviar mensaje <i class="material-icons right">send</i>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: COMPARACIÓN -->
+    <section id="comparacion" class="container section">
+      <div class="center-align" style="margin-bottom: 30px;">
+        <h2 class="header">Comparación: Materialize vs CSS propio</h2>
+        <p class="grey-text text-darken-2">Observa la diferencia en el código y el resultado visual.</p>
+      </div>
+      <div class="row">
+        <div class="col s12 m6">
+          <article class="card hoverable">
+            <div class="card-content">
+              <span class="card-title red-text text-darken-2">Tarjeta con Materialize</span>
+              <p>Reutiliza clases y componentes ya definidos. Requiere menos código HTML y mantiene la coherencia visual automática.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col s12 m6">
+          <article class="tarjeta-propia">
+            <span class="titulo-propio">Tarjeta con CSS propio</span>
+            <p>Creada desde cero con control total de estilos. Requiere escribir el CSS manualmente, pero permite diseños únicos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Materialize JS (Framework) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  
+  <!-- Script propio (Mejores prácticas: archivo externo) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
